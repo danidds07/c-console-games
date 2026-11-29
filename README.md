@@ -2,6 +2,10 @@
 
 # Console Games in C
 
+<p><img alt="C11" src="https://img.shields.io/badge/language-C11-00599C?style=flat-square&labelColor=1B2632&logo=c&logoColor=white"></p>
+
+**Horse race and hangman in the terminal, in pure C**, using only the standard library.
+
 A collection of terminal games written in C to practice programming logic in my Algorithms 1 and 2 courses. There are two independent games that run straight in the console, with no external libraries.
 
 ## What you can play
@@ -23,13 +27,13 @@ There are no external dependencies or build system; each game compiles on its ow
 
 **Horse Race**
 ```bash
-gcc horse-race/corridadecavalos.cpp -o horse-race
+gcc horse-race/corridadecavalos.c -o horse-race
 ./horse-race
 ```
 
 **Hangman**
 ```bash
-gcc hangman/jogodaforca.cpp -o hangman
+gcc hangman/jogodaforca.c -o hangman
 ./hangman
 ```
 
@@ -37,9 +41,9 @@ gcc hangman/jogodaforca.cpp -o hangman
 ```text
 c-console-games/
 |-- horse-race/
-|   `-- corridadecavalos.cpp
+|   `-- corridadecavalos.c
 |-- hangman/
-|   `-- jogodaforca.cpp
+|   `-- jogodaforca.c
 `-- README.md
 ```
 
@@ -49,4 +53,4 @@ Both games were built as exercises for the Algorithms 1 and 2 courses, focusing 
 
 ## Author
 
-Horse Race developed by Daniel Augusto Silva.
+Horse Race developed by [Daniel Augusto Silva](https://github.com/danidds07).

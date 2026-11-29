@@ -2,6 +2,10 @@
 
 # Jogos de Console em C
 
+<p><img alt="C11" src="https://img.shields.io/badge/language-C11-00599C?style=flat-square&labelColor=1B2632&logo=c&logoColor=white"></p>
+
+**Corrida de cavalos e jogo da forca no terminal, em C puro**, só com a biblioteca padrão.
+
 Coleção de jogos de terminal escritos em C, feitos para praticar lógica de programação
 nas disciplinas de Algoritmos 1 e 2. São dois jogos independentes que rodam direto no
 console, sem bibliotecas externas.
@@ -28,13 +32,13 @@ Não há dependências externas nem sistema de build; cada jogo compila sozinho 
 
 **Corrida de Cavalos**
 ```bash
-gcc horse-race/corridadecavalos.cpp -o horse-race
+gcc horse-race/corridadecavalos.c -o horse-race
 ./horse-race
 ```
 
 **Jogo da Forca**
 ```bash
-gcc hangman/jogodaforca.cpp -o hangman
+gcc hangman/jogodaforca.c -o hangman
 ./hangman
 ```
 
@@ -42,9 +46,9 @@ gcc hangman/jogodaforca.cpp -o hangman
 ```text
 c-console-games/
 |-- horse-race/
-|   `-- corridadecavalos.cpp
+|   `-- corridadecavalos.c
 |-- hangman/
-|   `-- jogodaforca.cpp
+|   `-- jogodaforca.c
 `-- README.md
 ```
 
@@ -56,4 +60,4 @@ geração de eventos aleatórios. Foi um projeto em dupla: eu fiz a Corrida de C
 
 ## Autor
 
-Corrida de Cavalos desenvolvida por Daniel Augusto Silva.
+Corrida de Cavalos desenvolvida por [Daniel Augusto Silva](https://github.com/danidds07).
