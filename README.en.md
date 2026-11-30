@@ -1,56 +1,42 @@
 [Português](README.md) | **English**
 
-# Console Games in C
+# Console games in C
 
 <p><img alt="C11" src="https://img.shields.io/badge/language-C11-00599C?style=flat-square&labelColor=1B2632&logo=c&logoColor=white"></p>
 
-**Horse race and hangman in the terminal, in pure C**, using only the standard library.
+Two terminal games in plain C, made in a pair for the Algorithms 1 and 2 courses to practice loops, conditionals, strings and random numbers. I wrote the Horse Race and my classmate wrote the Hangman.
 
-A collection of terminal games written in C to practice programming logic in my Algorithms 1 and 2 courses. There are two independent games that run straight in the console, with no external libraries.
+## The games
 
-## What you can play
+- **Horse Race**: you pick one of 3 horses and the distance (20, 35 or 50); every round each horse moves 1 to 3 spaces until one crosses the line. The win count stays on screen between games, with colors in the terminal.
+- **Hangman**: guess the word with a limited number of tries, with the gallows drawing updated after each miss.
 
-- **Horse Race**: a simulated race with random movement each round, until a horse crosses the finish line.
-- **Hangman**: the classic word-guessing game, with a limited number of attempts and the gallows drawing updated in the terminal.
+The games are in Portuguese.
 
-Both use only the C standard library (stdio, stdlib, string, time) for input and output, random number generation and text handling.
-
-## Tech stack
-
-- C
-- Standard library (stdio, stdlib, string, time)
-- Terminal interaction
-
-There are no external dependencies or build system; each game compiles on its own with gcc.
+Tech: C | standard library (stdio, stdlib, string, time)
 
 ## How to run
 
 **Horse Race**
 ```bash
-gcc horse-race/corridadecavalos.c -o horse-race
+gcc c-console-games/horse-race/corridadecavalos.c -o horse-race
 ./horse-race
 ```
 
 **Hangman**
 ```bash
-gcc hangman/jogodaforca.c -o hangman
+gcc c-console-games/hangman/jogodaforca.c -o hangman
 ./hangman
 ```
 
-## Project structure
+## Structure
+
 ```text
 c-console-games/
 |-- horse-race/
 |   `-- corridadecavalos.c
-|-- hangman/
-|   `-- jogodaforca.c
-`-- README.md
+`-- hangman/
+    `-- jogodaforca.c
 ```
 
-## Academic context
-
-Both games were built as exercises for the Algorithms 1 and 2 courses, focusing on loops, conditionals, string handling and random events. It was a pair project: I wrote the Horse Race and my classmate wrote Hangman.
-
-## Author
-
-Horse Race developed by [Daniel Augusto Silva](https://github.com/danidds07).
+Horse Race made by [Daniel Augusto Silva](https://github.com/danidds07).
