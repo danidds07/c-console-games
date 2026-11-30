@@ -1,63 +1,40 @@
 **Português** | [English](README.en.md)
 
-# Jogos de Console em C
+# Jogos de console em C
 
 <p><img alt="C11" src="https://img.shields.io/badge/language-C11-00599C?style=flat-square&labelColor=1B2632&logo=c&logoColor=white"></p>
 
-**Corrida de cavalos e jogo da forca no terminal, em C puro**, só com a biblioteca padrão.
+Dois jogos de terminal em C puro, feitos em dupla nas disciplinas de Algoritmos 1 e 2 para praticar laços, condicionais, strings e números aleatórios. Eu fiz a Corrida de Cavalos e meu colega fez o Jogo da Forca.
 
-Coleção de jogos de terminal escritos em C, feitos para praticar lógica de programação
-nas disciplinas de Algoritmos 1 e 2. São dois jogos independentes que rodam direto no
-console, sem bibliotecas externas.
+## Os jogos
 
-## O que dá para jogar
+- **Corrida de Cavalos**: você escolhe um de 3 cavalos e a distância (20, 35 ou 50); a cada rodada cada cavalo anda de 1 a 3 casas, até um cruzar a linha. O placar de vitórias fica na tela entre uma partida e outra, com cores no terminal.
+- **Jogo da Forca**: adivinhar a palavra com tentativas limitadas, com o desenho da forca atualizado a cada erro.
 
-- **Corrida de Cavalos**: uma corrida simulada com movimento aleatório a cada rodada,
-  até um cavalo cruzar a linha de chegada.
-- **Jogo da Forca**: o clássico jogo de adivinhar palavras, com número limitado de
-  tentativas e desenho da forca atualizado no terminal.
+Tecnologias: C | biblioteca padrão (stdio, stdlib, string, time)
 
-Os dois usam só a biblioteca padrão do C (stdio, stdlib, string, time) para entrada e
-saída, geração de números aleatórios e manipulação de texto.
-
-## Tecnologias
-
-- C
-- Biblioteca padrão (stdio, stdlib, string, time)
-- Interação via terminal
-
-Não há dependências externas nem sistema de build; cada jogo compila sozinho com o gcc.
-
-## Como executar
+## Como rodar
 
 **Corrida de Cavalos**
 ```bash
-gcc horse-race/corridadecavalos.c -o horse-race
-./horse-race
+gcc c-console-games/horse-race/corridadecavalos.c -o corrida
+./corrida
 ```
 
 **Jogo da Forca**
 ```bash
-gcc hangman/jogodaforca.c -o hangman
-./hangman
+gcc c-console-games/hangman/jogodaforca.c -o forca
+./forca
 ```
 
-## Estrutura do projeto
+## Estrutura
+
 ```text
 c-console-games/
 |-- horse-race/
 |   `-- corridadecavalos.c
-|-- hangman/
-|   `-- jogodaforca.c
-`-- README.md
+`-- hangman/
+    `-- jogodaforca.c
 ```
 
-## Contexto acadêmico
-
-Os dois jogos foram feitos como exercício para as disciplinas de Algoritmos 1 e 2,
-com foco em laços de repetição, estruturas condicionais, manipulação de strings e
-geração de eventos aleatórios. Foi um projeto em dupla: eu fiz a Corrida de Cavalos e meu colega fez o Jogo da Forca.
-
-## Autor
-
-Corrida de Cavalos desenvolvida por [Daniel Augusto Silva](https://github.com/danidds07).
+Corrida de Cavalos feita por [Daniel Augusto Silva](https://github.com/danidds07).
